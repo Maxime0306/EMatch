@@ -1,0 +1,11 @@
+{
+  "updatedAt": "2026-12-09T12:30:00.000Z",
+  "source": "demo",
+  "counts": {
+    "total": 18,
+    "live": 4,
+    "upcoming": 7,
+    "past": 7,
+    "teams": 26
+  }
+}

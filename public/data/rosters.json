@@ -1,0 +1,369 @@
+{
+  "1001": {
+    "id": 1001,
+    "name": "Gentle Mates",
+    "acronym": "M8",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 10011, "handle": "kAdavra", "firstName": "Thomas", "lastName": "Johner", "role": "Controller", "nationality": "FR", "imageUrl": null },
+      { "id": 10012, "handle": "Minny", "firstName": "Patrik", "lastName": "Hušek", "role": "Sentinel", "nationality": "CZ", "imageUrl": null },
+      { "id": 10013, "handle": "Click", "firstName": "Haydem", "lastName": "Ali", "role": "Duelist", "nationality": "DE", "imageUrl": null },
+      { "id": 10014, "handle": "RobbieBk", "firstName": "Robbie", "lastName": "Boerkamp", "role": "IGL / Initiator", "nationality": "NL", "imageUrl": null },
+      { "id": 10015, "handle": "Zyppan", "firstName": "Pontus", "lastName": "Eek", "role": "Flex", "nationality": "SE", "imageUrl": null }
+    ]
+  },
+  "1002": {
+    "id": 1002,
+    "name": "Fnatic",
+    "acronym": "FNC",
+    "logo": null,
+    "location": "GB",
+    "players": [
+      { "id": 10021, "handle": "Boaster", "firstName": "Jake", "lastName": "Howlett", "role": "IGL / Controller", "nationality": "GB", "imageUrl": null },
+      { "id": 10022, "handle": "Alfajer", "firstName": "Emir", "lastName": "Beder", "role": "Sentinel", "nationality": "TR", "imageUrl": null },
+      { "id": 10023, "handle": "Chronicle", "firstName": "Timofey", "lastName": "Khromov", "role": "Flex", "nationality": "RU", "imageUrl": null },
+      { "id": 10024, "handle": "kaajak", "firstName": "Kajetan", "lastName": "Haremski", "role": "Duelist", "nationality": "PL", "imageUrl": null },
+      { "id": 10025, "handle": "crashies", "firstName": "Austin", "lastName": "Roberts", "role": "Initiator", "nationality": "US", "imageUrl": null }
+    ]
+  },
+  "1003": {
+    "id": 1003,
+    "name": "Team Heretics",
+    "acronym": "TH",
+    "logo": null,
+    "location": "ES",
+    "players": [
+      { "id": 10031, "handle": "Boo", "firstName": "Ričardas", "lastName": "Lukaševičius", "role": "IGL / Controller", "nationality": "LT", "imageUrl": null },
+      { "id": 10032, "handle": "MiniBoo", "firstName": "Dominykas", "lastName": "Lukaševičius", "role": "Duelist", "nationality": "LT", "imageUrl": null },
+      { "id": 10033, "handle": "benjyfishy", "firstName": "Benjy", "lastName": "Fish", "role": "Sentinel", "nationality": "GB", "imageUrl": null },
+      { "id": 10034, "handle": "RieNs", "firstName": "Enes", "lastName": "Ecirli", "role": "Initiator", "nationality": "TR", "imageUrl": null },
+      { "id": 10035, "handle": "Wo0t", "firstName": "Mert", "lastName": "Alkan", "role": "Flex", "nationality": "TR", "imageUrl": null }
+    ]
+  },
+  "1004": {
+    "id": 1004,
+    "name": "Team Liquid",
+    "acronym": "TL",
+    "logo": null,
+    "location": "NL",
+    "players": [
+      { "id": 10041, "handle": "nAts", "firstName": "Ayaz", "lastName": "Akhmetshin", "role": "IGL / Sentinel", "nationality": "RU", "imageUrl": null },
+      { "id": 10042, "handle": "Keiko", "firstName": "Georgio", "lastName": "Sanassy", "role": "Controller", "nationality": "GB", "imageUrl": null },
+      { "id": 10043, "handle": "kamo", "firstName": "Kamil", "lastName": "Frąckowiak", "role": "Duelist", "nationality": "PL", "imageUrl": null },
+      { "id": 10044, "handle": "paTiTek", "firstName": "Patryk", "lastName": "Fabrowski", "role": "Flex", "nationality": "PL", "imageUrl": null },
+      { "id": 10045, "handle": "Serial", "firstName": "Maikls", "lastName": "Zdanovs", "role": "Initiator", "nationality": "LV", "imageUrl": null }
+    ]
+  },
+  "1005": {
+    "id": 1005,
+    "name": "KOI",
+    "acronym": "KOI",
+    "logo": null,
+    "location": "ES",
+    "players": [
+      { "id": 10051, "handle": "sheydos", "firstName": "Bogdan", "lastName": "Naumov", "role": "Sentinel", "nationality": "RU", "imageUrl": null },
+      { "id": 10052, "handle": "grubinho", "firstName": "Grzegorz", "lastName": "Ryczko", "role": "Controller", "nationality": "PL", "imageUrl": null },
+      { "id": 10053, "handle": "flyuh", "firstName": "Xavier", "lastName": "Carlson", "role": "IGL / Initiator", "nationality": "US", "imageUrl": null },
+      { "id": 10054, "handle": "Filu", "firstName": "Dawid", "lastName": "Czarnecki", "role": "Duelist", "nationality": "PL", "imageUrl": null },
+      { "id": 10055, "handle": "soulcas", "firstName": "Dom", "lastName": "Sulcas", "role": "Flex", "nationality": "GB", "imageUrl": null }
+    ]
+  },
+  "2001": {
+    "id": 2001,
+    "name": "Karmine Corp",
+    "acronym": "KC",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 20011, "handle": "Canna", "firstName": "Kim", "lastName": "Chang-dong", "role": "Top", "nationality": "KR", "imageUrl": null },
+      { "id": 20012, "handle": "Yike", "firstName": "Martin", "lastName": "Sundelin", "role": "Jungle", "nationality": "SE", "imageUrl": null },
+      { "id": 20013, "handle": "Vladi", "firstName": "Vladimiros", "lastName": "Kourtidis", "role": "Mid", "nationality": "GR", "imageUrl": null },
+      { "id": 20014, "handle": "Caliste", "firstName": "Caliste", "lastName": "Henry-Hennebert", "role": "Bot", "nationality": "FR", "imageUrl": null },
+      { "id": 20015, "handle": "Targamas", "firstName": "Raphaël", "lastName": "Crabbé", "role": "Support", "nationality": "BE", "imageUrl": null }
+    ]
+  },
+  "2002": {
+    "id": 2002,
+    "name": "G2 Esports",
+    "acronym": "G2",
+    "logo": null,
+    "location": "DE",
+    "players": [
+      { "id": 20021, "handle": "BrokenBlade", "firstName": "Sergen", "lastName": "Çelik", "role": "Top", "nationality": "DE", "imageUrl": null },
+      { "id": 20022, "handle": "SkewMond", "firstName": "Rudy", "lastName": "Semaan", "role": "Jungle", "nationality": "FR", "imageUrl": null },
+      { "id": 20023, "handle": "Caps", "firstName": "Rasmus", "lastName": "Winther", "role": "Mid", "nationality": "DK", "imageUrl": null },
+      { "id": 20024, "handle": "Hans Sama", "firstName": "Steven", "lastName": "Liv", "role": "Bot", "nationality": "FR", "imageUrl": null },
+      { "id": 20025, "handle": "Labrov", "firstName": "Labros", "lastName": "Papoutsakis", "role": "Support", "nationality": "GR", "imageUrl": null }
+    ]
+  },
+  "2003": {
+    "id": 2003,
+    "name": "T1",
+    "acronym": "T1",
+    "logo": null,
+    "location": "KR",
+    "players": [
+      { "id": 20031, "handle": "Doran", "firstName": "Choi", "lastName": "Hyeon-joon", "role": "Top", "nationality": "KR", "imageUrl": null },
+      { "id": 20032, "handle": "Oner", "firstName": "Mun", "lastName": "Hyeon-jun", "role": "Jungle", "nationality": "KR", "imageUrl": null },
+      { "id": 20033, "handle": "Faker", "firstName": "Lee", "lastName": "Sang-hyeok", "role": "Mid", "nationality": "KR", "imageUrl": null },
+      { "id": 20034, "handle": "Gumayusi", "firstName": "Lee", "lastName": "Min-hyeong", "role": "Bot", "nationality": "KR", "imageUrl": null },
+      { "id": 20035, "handle": "Keria", "firstName": "Ryu", "lastName": "Min-seok", "role": "Support", "nationality": "KR", "imageUrl": null }
+    ]
+  },
+  "2004": {
+    "id": 2004,
+    "name": "Gen.G",
+    "acronym": "GEN",
+    "logo": null,
+    "location": "KR",
+    "players": [
+      { "id": 20041, "handle": "Kiin", "firstName": "Kim", "lastName": "Gi-in", "role": "Top", "nationality": "KR", "imageUrl": null },
+      { "id": 20042, "handle": "Canyon", "firstName": "Kim", "lastName": "Geon-bu", "role": "Jungle", "nationality": "KR", "imageUrl": null },
+      { "id": 20043, "handle": "Chovy", "firstName": "Jeong", "lastName": "Ji-hoon", "role": "Mid", "nationality": "KR", "imageUrl": null },
+      { "id": 20044, "handle": "Ruler", "firstName": "Park", "lastName": "Jae-hyuk", "role": "Bot", "nationality": "KR", "imageUrl": null },
+      { "id": 20045, "handle": "Duro", "firstName": "Joo", "lastName": "Min-kyu", "role": "Support", "nationality": "KR", "imageUrl": null }
+    ]
+  },
+  "2005": {
+    "id": 2005,
+    "name": "Fnatic LoL",
+    "acronym": "FNC",
+    "logo": null,
+    "location": "GB",
+    "players": [
+      { "id": 20051, "handle": "Oscarinin", "firstName": "Óscar", "lastName": "Muñoz", "role": "Top", "nationality": "ES", "imageUrl": null },
+      { "id": 20052, "handle": "Razork", "firstName": "Iván", "lastName": "Martín", "role": "Jungle", "nationality": "ES", "imageUrl": null },
+      { "id": 20053, "handle": "Humanoid", "firstName": "Marek", "lastName": "Brázda", "role": "Mid", "nationality": "CZ", "imageUrl": null },
+      { "id": 20054, "handle": "Upset", "firstName": "Elias", "lastName": "Lipp", "role": "Bot", "nationality": "DE", "imageUrl": null },
+      { "id": 20055, "handle": "Mikyx", "firstName": "Mihael", "lastName": "Mehle", "role": "Support", "nationality": "SI", "imageUrl": null }
+    ]
+  },
+  "3001": {
+    "id": 3001,
+    "name": "Team Vitality",
+    "acronym": "VIT",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 30011, "handle": "apEX", "firstName": "Dan", "lastName": "Madesclaire", "role": "IGL", "nationality": "FR", "imageUrl": null },
+      { "id": 30012, "handle": "ZywOo", "firstName": "Mathieu", "lastName": "Herbaut", "role": "AWPer", "nationality": "FR", "imageUrl": null },
+      { "id": 30013, "handle": "flameZ", "firstName": "Shahar", "lastName": "Shushan", "role": "Entry Fragger", "nationality": "IL", "imageUrl": null },
+      { "id": 30014, "handle": "mezii", "firstName": "William", "lastName": "Merriman", "role": "Rifler", "nationality": "GB", "imageUrl": null },
+      { "id": 30015, "handle": "ropz", "firstName": "Robin", "lastName": "Kool", "role": "Lurker", "nationality": "EE", "imageUrl": null }
+    ]
+  },
+  "3002": {
+    "id": 3002,
+    "name": "Natus Vincere",
+    "acronym": "NAVI",
+    "logo": null,
+    "location": "UA",
+    "players": [
+      { "id": 30021, "handle": "Aleksib", "firstName": "Aleksi", "lastName": "Virolainen", "role": "IGL", "nationality": "FI", "imageUrl": null },
+      { "id": 30022, "handle": "w0nderful", "firstName": "Ihor", "lastName": "Zhdanov", "role": "AWPer", "nationality": "UA", "imageUrl": null },
+      { "id": 30023, "handle": "b1t", "firstName": "Valeriy", "lastName": "Vakhovskiy", "role": "Rifler", "nationality": "UA", "imageUrl": null },
+      { "id": 30024, "handle": "jL", "firstName": "Justinas", "lastName": "Lekavicius", "role": "Rifler", "nationality": "LT", "imageUrl": null },
+      { "id": 30025, "handle": "iM", "firstName": "Mihai", "lastName": "Ivan", "role": "Entry Fragger", "nationality": "RO", "imageUrl": null }
+    ]
+  },
+  "3003": {
+    "id": 3003,
+    "name": "FaZe Clan",
+    "acronym": "FAZE",
+    "logo": null,
+    "location": "EU",
+    "players": [
+      { "id": 30031, "handle": "karrigan", "firstName": "Finn", "lastName": "Andersen", "role": "IGL", "nationality": "DK", "imageUrl": null },
+      { "id": 30032, "handle": "broky", "firstName": "Helvijs", "lastName": "Saukants", "role": "AWPer", "nationality": "LV", "imageUrl": null },
+      { "id": 30033, "handle": "rain", "firstName": "Håvard", "lastName": "Nygaard", "role": "Entry Fragger", "nationality": "NO", "imageUrl": null },
+      { "id": 30034, "handle": "frozen", "firstName": "David", "lastName": "Čerňanský", "role": "Rifler", "nationality": "SK", "imageUrl": null },
+      { "id": 30035, "handle": "EliGE", "firstName": "Jonathan", "lastName": "Jablonowski", "role": "Rifler", "nationality": "US", "imageUrl": null }
+    ]
+  },
+  "3004": {
+    "id": 3004,
+    "name": "Team Spirit",
+    "acronym": "TS",
+    "logo": null,
+    "location": "RU",
+    "players": [
+      { "id": 30041, "handle": "chopper", "firstName": "Leonid", "lastName": "Vishnyakov", "role": "IGL", "nationality": "RU", "imageUrl": null },
+      { "id": 30042, "handle": "donk", "firstName": "Danil", "lastName": "Kryshkovets", "role": "Entry Fragger", "nationality": "RU", "imageUrl": null },
+      { "id": 30043, "handle": "sh1ro", "firstName": "Dmitry", "lastName": "Sokolov", "role": "AWPer", "nationality": "RU", "imageUrl": null },
+      { "id": 30044, "handle": "magixx", "firstName": "Boris", "lastName": "Vorobiev", "role": "Rifler", "nationality": "RU", "imageUrl": null },
+      { "id": 30045, "handle": "zont1x", "firstName": "Myroslav", "lastName": "Plakhotia", "role": "Rifler", "nationality": "UA", "imageUrl": null }
+    ]
+  },
+  "4001": {
+    "id": 4001,
+    "name": "Gentle Mates Alpine",
+    "acronym": "M8",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 40011, "handle": "seikoo", "firstName": "Enzo", "lastName": "Grondein", "role": "Striker", "nationality": "FR", "imageUrl": null },
+      { "id": 40012, "handle": "juicy", "firstName": "Charles", "lastName": "Sabiani", "role": "Midfield", "nationality": "FR", "imageUrl": null },
+      { "id": 40013, "handle": "Radosin", "firstName": "Andrea", "lastName": "Radovanović", "role": "Flex", "nationality": "FR", "imageUrl": null }
+    ]
+  },
+  "4002": {
+    "id": 4002,
+    "name": "Team BDS",
+    "acronym": "BDS",
+    "logo": null,
+    "location": "CH",
+    "players": [
+      { "id": 40021, "handle": "M0nkey M00n", "firstName": "Evan", "lastName": "Rogez", "role": "Captain", "nationality": "FR", "imageUrl": null },
+      { "id": 40022, "handle": "ExoTiiK", "firstName": "Brice", "lastName": "Bigeard", "role": "Striker", "nationality": "FR", "imageUrl": null },
+      { "id": 40023, "handle": "dralii", "firstName": "Samy", "lastName": "Hajji", "role": "Mechanical", "nationality": "MA", "imageUrl": null }
+    ]
+  },
+  "4003": {
+    "id": 4003,
+    "name": "Karmine Corp RL",
+    "acronym": "KC",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 40031, "handle": "Vatira", "firstName": "Axel", "lastName": "Touret", "role": "Captain", "nationality": "FR", "imageUrl": null },
+      { "id": 40032, "handle": "Atow", "firstName": "Tristan", "lastName": "Soyez", "role": "Striker", "nationality": "BE", "imageUrl": null },
+      { "id": 40033, "handle": "dralii", "firstName": "Samy", "lastName": "Hajji", "role": "Flex", "nationality": "MA", "imageUrl": null }
+    ]
+  },
+  "4004": {
+    "id": 4004,
+    "name": "Team Vitality RL",
+    "acronym": "VIT",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 40041, "handle": "zen", "firstName": "Alexis", "lastName": "Bernier", "role": "Striker", "nationality": "FR", "imageUrl": null },
+      { "id": 40042, "handle": "M0nkey M00n", "firstName": "Evan", "lastName": "Rogez", "role": "Captain", "nationality": "FR", "imageUrl": null },
+      { "id": 40043, "handle": "ExoTiiK", "firstName": "Brice", "lastName": "Bigeard", "role": "Midfield", "nationality": "FR", "imageUrl": null }
+    ]
+  },
+  "5001": {
+    "id": 5001,
+    "name": "Paris Gentle Mates",
+    "acronym": "M8",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 50011, "handle": "Lynz", "firstName": "Thomas", "lastName": "Gregorio", "role": "SMG", "nationality": "FR", "imageUrl": null },
+      { "id": 50012, "handle": "Kismet", "firstName": "Matthew", "lastName": "Tinsley", "role": "SMG", "nationality": "US", "imageUrl": null },
+      { "id": 50013, "handle": "Priestahh", "firstName": "Preston", "lastName": "Greiner", "role": "Flex AR", "nationality": "US", "imageUrl": null },
+      { "id": 50014, "handle": "Skyz", "firstName": "Cesar", "lastName": "Bueno", "role": "Main AR", "nationality": "US", "imageUrl": null }
+    ]
+  },
+  "5002": {
+    "id": 5002,
+    "name": "OpTic Texas",
+    "acronym": "OPT",
+    "logo": null,
+    "location": "US",
+    "players": [
+      { "id": 50021, "handle": "Shotzzy", "firstName": "Anthony", "lastName": "Cuevas-Castro", "role": "SMG", "nationality": "US", "imageUrl": null },
+      { "id": 50022, "handle": "Dashy", "firstName": "Brandon", "lastName": "Otell", "role": "Main AR", "nationality": "CA", "imageUrl": null },
+      { "id": 50023, "handle": "Kenny", "firstName": "Kenneth", "lastName": "Williams", "role": "Flex AR", "nationality": "US", "imageUrl": null },
+      { "id": 50024, "handle": "Pred", "firstName": "Amer", "lastName": "Zulbeari", "role": "SMG", "nationality": "AU", "imageUrl": null }
+    ]
+  },
+  "5003": {
+    "id": 5003,
+    "name": "Atlanta FaZe",
+    "acronym": "ATL",
+    "logo": null,
+    "location": "US",
+    "players": [
+      { "id": 50031, "handle": "aBeZy", "firstName": "Tyler", "lastName": "Pharris", "role": "SMG", "nationality": "US", "imageUrl": null },
+      { "id": 50032, "handle": "Simp", "firstName": "Chris", "lastName": "Lehr", "role": "SMG", "nationality": "US", "imageUrl": null },
+      { "id": 50033, "handle": "Cellium", "firstName": "McArthur", "lastName": "Jovel", "role": "Main AR", "nationality": "US", "imageUrl": null },
+      { "id": 50034, "handle": "Drazah", "firstName": "Zack", "lastName": "Jordan", "role": "Flex AR", "nationality": "US", "imageUrl": null }
+    ]
+  },
+  "6001": {
+    "id": 6001,
+    "name": "Team Falcons",
+    "acronym": "FLC",
+    "logo": null,
+    "location": "SA",
+    "players": [
+      { "id": 60011, "handle": "skiter", "firstName": "Oliver", "lastName": "Lepko", "role": "Carry", "nationality": "SK", "imageUrl": null },
+      { "id": 60012, "handle": "Malr1ne", "firstName": "Stanislav", "lastName": "Potorak", "role": "Mid", "nationality": "RU", "imageUrl": null },
+      { "id": 60013, "handle": "ATF", "firstName": "Ammar", "lastName": "Al-Assaf", "role": "Offlane", "nationality": "JO", "imageUrl": null },
+      { "id": 60014, "handle": "Cr1t-", "firstName": "Andreas", "lastName": "Nielsen", "role": "Soft Support", "nationality": "DK", "imageUrl": null },
+      { "id": 60015, "handle": "Sneyking", "firstName": "Jingjun", "lastName": "Wu", "role": "Hard Support", "nationality": "US", "imageUrl": null }
+    ]
+  },
+  "6002": {
+    "id": 6002,
+    "name": "Gaimin Gladiators",
+    "acronym": "GG",
+    "logo": null,
+    "location": "EU",
+    "players": [
+      { "id": 60021, "handle": "watson", "firstName": "Alimzhan", "lastName": "Islambekov", "role": "Carry", "nationality": "KZ", "imageUrl": null },
+      { "id": 60022, "handle": "Quinn", "firstName": "Quinn", "lastName": "Callahan", "role": "Mid", "nationality": "US", "imageUrl": null },
+      { "id": 60023, "handle": "Ace", "firstName": "Marcus", "lastName": "Hoelgaard", "role": "Offlane", "nationality": "DK", "imageUrl": null },
+      { "id": 60024, "handle": "tOfu", "firstName": "Erik", "lastName": "Engel", "role": "Soft Support", "nationality": "DE", "imageUrl": null },
+      { "id": 60025, "handle": "Seleri", "firstName": "Melchior", "lastName": "Hillenkamp", "role": "Hard Support", "nationality": "NL", "imageUrl": null }
+    ]
+  },
+  "6003": {
+    "id": 6003,
+    "name": "Team Liquid Dota",
+    "acronym": "TL",
+    "logo": null,
+    "location": "EU",
+    "players": [
+      { "id": 60031, "handle": "miCKe", "firstName": "Michael", "lastName": "Vu", "role": "Carry", "nationality": "SE", "imageUrl": null },
+      { "id": 60032, "handle": "Nisha", "firstName": "Michał", "lastName": "Jankowski", "role": "Mid", "nationality": "PL", "imageUrl": null },
+      { "id": 60033, "handle": "SabeRLighT-", "firstName": "Jonáš", "lastName": "Volek", "role": "Offlane", "nationality": "CZ", "imageUrl": null },
+      { "id": 60034, "handle": "Boxi", "firstName": "Samuel", "lastName": "Svahn", "role": "Soft Support", "nationality": "SE", "imageUrl": null },
+      { "id": 60035, "handle": "Insania", "firstName": "Aydin", "lastName": "Sarkohi", "role": "Hard Support", "nationality": "SE", "imageUrl": null }
+    ]
+  },
+  "7001": {
+    "id": 7001,
+    "name": "Team BDS R6",
+    "acronym": "BDS",
+    "logo": null,
+    "location": "FR",
+    "players": [
+      { "id": 70011, "handle": "Shaiiko", "firstName": "Stéphane", "lastName": "Lebleu", "role": "Entry Fragger", "nationality": "FR", "imageUrl": null },
+      { "id": 70012, "handle": "LikEfac", "firstName": "Théo", "lastName": "Mariano", "role": "IGL / Flex", "nationality": "FR", "imageUrl": null },
+      { "id": 70013, "handle": "BriD", "firstName": "Loïc", "lastName": "Chongthep", "role": "Support", "nationality": "FR", "imageUrl": null },
+      { "id": 70014, "handle": "Solotov", "firstName": "Fatih", "lastName": "Türker", "role": "Entry Fragger", "nationality": "TR", "imageUrl": null },
+      { "id": 70015, "handle": "Yuzus", "firstName": "Josh", "lastName": "Pritchard", "role": "Flex", "nationality": "GB", "imageUrl": null }
+    ]
+  },
+  "7002": {
+    "id": 7002,
+    "name": "G2 Esports R6",
+    "acronym": "G2",
+    "logo": null,
+    "location": "EU",
+    "players": [
+      { "id": 70021, "handle": "Alem4o", "firstName": "Karl", "lastName": "Zarth", "role": "IGL / Flex", "nationality": "BR", "imageUrl": null },
+      { "id": 70022, "handle": "Doki", "firstName": "Jack", "lastName": "Robertson", "role": "Entry Fragger", "nationality": "GB", "imageUrl": null },
+      { "id": 70023, "handle": "UUNO", "firstName": "Aleksi", "lastName": "Työppönen", "role": "Support", "nationality": "FI", "imageUrl": null },
+      { "id": 70024, "handle": "BlaZ", "firstName": "Alexandre", "lastName": "Thomas", "role": "Entry Fragger", "nationality": "FR", "imageUrl": null },
+      { "id": 70025, "handle": "Loira", "firstName": "Roberto", "lastName": "Camargo", "role": "Flex", "nationality": "BR", "imageUrl": null }
+    ]
+  },
+  "7003": {
+    "id": 7003,
+    "name": "Team Secret",
+    "acronym": "SEC",
+    "logo": null,
+    "location": "EU",
+    "players": [
+      { "id": 70031, "handle": "Savage", "firstName": "Lucas", "lastName": "Alves", "role": "IGL", "nationality": "SE", "imageUrl": null },
+      { "id": 70032, "handle": "Jume", "firstName": "Marc", "lastName": "Steinmann", "role": "Entry Fragger", "nationality": "DE", "imageUrl": null },
+      { "id": 70033, "handle": "Adrian", "firstName": "Adrian", "lastName": "Tryka", "role": "Support", "nationality": "PL", "imageUrl": null },
+      { "id": 70034, "handle": "Gruby", "firstName": "Dawid", "lastName": "Marciniak", "role": "Flex", "nationality": "PL", "imageUrl": null },
+      { "id": 70035, "handle": "Virtue", "firstName": "Jake", "lastName": "Grannan", "role": "Flex", "nationality": "AU", "imageUrl": null }
+    ]
+  }
+}

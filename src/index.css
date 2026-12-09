@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "DIN Next", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-canvas: #121212;
+  --color-surface: #1A1A1A;
+  --color-elevated: #232323;
+  --color-charcoal: #2D2D2D;
+  --color-primary: #FF005C;
+  --color-primary-dark: #410017;
+  --color-m8-pink: #EE3694;
+  --color-m8-lilac: #EC8FFF;
+  --color-m8-orange: #F7A221;
+  --color-success: #1FDC62;
+  --color-destructive: #FF0224;
+  --color-gold: #FFC400;
+  --color-lime: #B7FF00;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-elevated: #232323;
+  --bg-charcoal: #2D2D2D;
+  --accent-primary: #FF005C;
+  --accent-m8: #EE3694;
+  --status-live: #1FDC62;
+  --status-loss: #FF0224;
+  --tier-gold: #FFC400;
+  --text-primary: #F6F8F4;
+  --text-muted: #9E9E9E;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  background-color: #121212;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #121212;
+  color: #F6F8F4;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Gentle Suits brush highlight effect */
+.brush-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  padding: 0 0.22em;
+}
+.brush-highlight::before {
+  content: "";
+  position: absolute;
+  inset: 0.08em -0.05em 0.04em -0.05em;
+  background: #FF005C;
+  transform: skewX(-6deg) rotate(-1deg);
+  z-index: -1;
+}
+
+/* Subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121212;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D2D2D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF005C;
+}
+
+/* Hide scrollbar for horizontal game strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.animate-live-dot {
+  animation: pulse-live 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

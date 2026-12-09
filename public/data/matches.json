@@ -1,0 +1,578 @@
+[
+  {
+    "id": 900101,
+    "game": "valorant",
+    "status": "live",
+    "tier": "S",
+    "leagueName": "VCT EMEA",
+    "leagueLogo": null,
+    "tournamentName": "VCT 2026 EMEA Kickoff",
+    "stage": "Upper Bracket Semifinals",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-09T12:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/valorant_emea",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 1001,
+        "name": "Gentle Mates",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 1
+      },
+      {
+        "id": 1002,
+        "name": "Fnatic",
+        "acronym": "FNC",
+        "logo": null,
+        "location": "GB",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 900102,
+    "game": "lol",
+    "status": "live",
+    "tier": "S",
+    "leagueName": "LEC",
+    "leagueLogo": null,
+    "tournamentName": "LEC Winter 2026",
+    "stage": "Playoffs — Round 2",
+    "bestOf": 5,
+    "scheduledAt": "2026-12-09T11:30:00.000Z",
+    "streamUrl": "https://www.twitch.tv/lec",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 2001,
+        "name": "Karmine Corp",
+        "acronym": "KC",
+        "logo": null,
+        "location": "FR",
+        "score": 2
+      },
+      {
+        "id": 2002,
+        "name": "G2 Esports",
+        "acronym": "G2",
+        "logo": null,
+        "location": "DE",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 900103,
+    "game": "cs2",
+    "status": "live",
+    "tier": "S",
+    "leagueName": "BLAST Premier",
+    "leagueLogo": null,
+    "tournamentName": "BLAST Premier World Final",
+    "stage": "Group A Winners Match",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-09T12:15:00.000Z",
+    "streamUrl": "https://www.twitch.tv/blastpremier",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 3001,
+        "name": "Team Vitality",
+        "acronym": "VIT",
+        "logo": null,
+        "location": "FR",
+        "score": 1
+      },
+      {
+        "id": 3002,
+        "name": "Natus Vincere",
+        "acronym": "NAVI",
+        "logo": null,
+        "location": "UA",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900104,
+    "game": "rl",
+    "status": "live",
+    "tier": "S",
+    "leagueName": "RLCS",
+    "leagueLogo": null,
+    "tournamentName": "RLCS 2026 EU Open Qualifier",
+    "stage": "Quarterfinals",
+    "bestOf": 7,
+    "scheduledAt": "2026-12-09T12:20:00.000Z",
+    "streamUrl": "https://www.twitch.tv/rocketleague",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 4001,
+        "name": "Gentle Mates Alpine",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 3
+      },
+      {
+        "id": 4002,
+        "name": "Team BDS",
+        "acronym": "BDS",
+        "logo": null,
+        "location": "CH",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "id": 900201,
+    "game": "valorant",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "VCT EMEA",
+    "leagueLogo": null,
+    "tournamentName": "VCT 2026 EMEA Kickoff",
+    "stage": "Upper Bracket Semifinals",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-09T17:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/valorant_emea",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 1003,
+        "name": "Team Heretics",
+        "acronym": "TH",
+        "logo": null,
+        "location": "ES",
+        "score": 0
+      },
+      {
+        "id": 1004,
+        "name": "Team Liquid",
+        "acronym": "TL",
+        "logo": null,
+        "location": "NL",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900202,
+    "game": "cod",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "Call of Duty League",
+    "leagueLogo": null,
+    "tournamentName": "CDL Major I Qualifiers",
+    "stage": "Week 3 — Match 2",
+    "bestOf": 5,
+    "scheduledAt": "2026-12-09T19:30:00.000Z",
+    "streamUrl": "https://www.youtube.com/codleague",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 5001,
+        "name": "Paris Gentle Mates",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 0
+      },
+      {
+        "id": 5002,
+        "name": "OpTic Texas",
+        "acronym": "OPT",
+        "logo": null,
+        "location": "US",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900203,
+    "game": "lol",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "LCK",
+    "leagueLogo": null,
+    "tournamentName": "LCK Cup 2026",
+    "stage": "Group Stage",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-10T09:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/lck",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 2003,
+        "name": "T1",
+        "acronym": "T1",
+        "logo": null,
+        "location": "KR",
+        "score": 0
+      },
+      {
+        "id": 2004,
+        "name": "Gen.G",
+        "acronym": "GEN",
+        "logo": null,
+        "location": "KR",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900204,
+    "game": "cs2",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "IEM",
+    "leagueLogo": null,
+    "tournamentName": "IEM Katowice Play-In",
+    "stage": "Upper Round 1",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-10T14:30:00.000Z",
+    "streamUrl": "https://www.twitch.tv/eslcs",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 3003,
+        "name": "FaZe Clan",
+        "acronym": "FAZE",
+        "logo": null,
+        "location": "EU",
+        "score": 0
+      },
+      {
+        "id": 3004,
+        "name": "Team Spirit",
+        "acronym": "TS",
+        "logo": null,
+        "location": "RU",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900205,
+    "game": "dota2",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "ESL Pro Tour",
+    "leagueLogo": null,
+    "tournamentName": "DreamLeague Season 25",
+    "stage": "Group Stage 2",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-10T16:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/esl_dota2",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 6001,
+        "name": "Team Falcons",
+        "acronym": "FLC",
+        "logo": null,
+        "location": "SA",
+        "score": 0
+      },
+      {
+        "id": 6002,
+        "name": "Gaimin Gladiators",
+        "acronym": "GG",
+        "logo": null,
+        "location": "EU",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900206,
+    "game": "r6",
+    "status": "upcoming",
+    "tier": "S",
+    "leagueName": "BLAST R6",
+    "leagueLogo": null,
+    "tournamentName": "Six Invitational Qualifiers",
+    "stage": "EU Finals",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-10T18:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/rainbow6",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 7001,
+        "name": "Team BDS R6",
+        "acronym": "BDS",
+        "logo": null,
+        "location": "FR",
+        "score": 0
+      },
+      {
+        "id": 7002,
+        "name": "G2 Esports R6",
+        "acronym": "G2",
+        "logo": null,
+        "location": "EU",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900207,
+    "game": "rl",
+    "status": "upcoming",
+    "tier": "A",
+    "leagueName": "RLCS",
+    "leagueLogo": null,
+    "tournamentName": "RLCS 2026 EU Open Qualifier",
+    "stage": "Quarterfinals",
+    "bestOf": 7,
+    "scheduledAt": "2026-12-11T16:00:00.000Z",
+    "streamUrl": "https://www.twitch.tv/rocketleague",
+    "winnerId": null,
+    "teams": [
+      {
+        "id": 4003,
+        "name": "Karmine Corp RL",
+        "acronym": "KC",
+        "logo": null,
+        "location": "FR",
+        "score": 0
+      },
+      {
+        "id": 4004,
+        "name": "Team Vitality RL",
+        "acronym": "VIT",
+        "logo": null,
+        "location": "FR",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900301,
+    "game": "valorant",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "VCT EMEA",
+    "leagueLogo": null,
+    "tournamentName": "VCT 2026 EMEA Kickoff",
+    "stage": "Opening Round",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-08T18:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 1001,
+    "teams": [
+      {
+        "id": 1001,
+        "name": "Gentle Mates",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 2
+      },
+      {
+        "id": 1005,
+        "name": "KOI",
+        "acronym": "KOI",
+        "logo": null,
+        "location": "ES",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900302,
+    "game": "cs2",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "BLAST Premier",
+    "leagueLogo": null,
+    "tournamentName": "BLAST Premier World Final",
+    "stage": "Group A Opening",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-08T15:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 3001,
+    "teams": [
+      {
+        "id": 3001,
+        "name": "Team Vitality",
+        "acronym": "VIT",
+        "logo": null,
+        "location": "FR",
+        "score": 2
+      },
+      {
+        "id": 3003,
+        "name": "FaZe Clan",
+        "acronym": "FAZE",
+        "logo": null,
+        "location": "EU",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 900303,
+    "game": "lol",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "LEC",
+    "leagueLogo": null,
+    "tournamentName": "LEC Winter 2026",
+    "stage": "Playoffs — Round 1",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-08T16:30:00.000Z",
+    "streamUrl": null,
+    "winnerId": 2001,
+    "teams": [
+      {
+        "id": 2001,
+        "name": "Karmine Corp",
+        "acronym": "KC",
+        "logo": null,
+        "location": "FR",
+        "score": 2
+      },
+      {
+        "id": 2005,
+        "name": "Fnatic LoL",
+        "acronym": "FNC",
+        "logo": null,
+        "location": "GB",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 900304,
+    "game": "cod",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "Call of Duty League",
+    "leagueLogo": null,
+    "tournamentName": "CDL Major I Qualifiers",
+    "stage": "Week 2 — Match 4",
+    "bestOf": 5,
+    "scheduledAt": "2026-12-07T20:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 5001,
+    "teams": [
+      {
+        "id": 5001,
+        "name": "Paris Gentle Mates",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 3
+      },
+      {
+        "id": 5003,
+        "name": "Atlanta FaZe",
+        "acronym": "ATL",
+        "logo": null,
+        "location": "US",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "id": 900305,
+    "game": "rl",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "RLCS",
+    "leagueLogo": null,
+    "tournamentName": "RLCS 2026 EU Open Qualifier",
+    "stage": "Swiss Round 5",
+    "bestOf": 5,
+    "scheduledAt": "2026-12-07T17:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 4001,
+    "teams": [
+      {
+        "id": 4001,
+        "name": "Gentle Mates Alpine",
+        "acronym": "M8",
+        "logo": null,
+        "location": "FR",
+        "score": 3
+      },
+      {
+        "id": 4004,
+        "name": "Team Vitality RL",
+        "acronym": "VIT",
+        "logo": null,
+        "location": "FR",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 900306,
+    "game": "dota2",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "ESL Pro Tour",
+    "leagueLogo": null,
+    "tournamentName": "DreamLeague Season 25",
+    "stage": "Group Stage 1",
+    "bestOf": 2,
+    "scheduledAt": "2026-12-07T13:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 6001,
+    "teams": [
+      {
+        "id": 6001,
+        "name": "Team Falcons",
+        "acronym": "FLC",
+        "logo": null,
+        "location": "SA",
+        "score": 2
+      },
+      {
+        "id": 6003,
+        "name": "Team Liquid Dota",
+        "acronym": "TL",
+        "logo": null,
+        "location": "EU",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": 900307,
+    "game": "r6",
+    "status": "past",
+    "tier": "S",
+    "leagueName": "BLAST R6",
+    "leagueLogo": null,
+    "tournamentName": "Six Invitational Qualifiers",
+    "stage": "EU Semifinals",
+    "bestOf": 3,
+    "scheduledAt": "2026-12-06T19:00:00.000Z",
+    "streamUrl": null,
+    "winnerId": 7001,
+    "teams": [
+      {
+        "id": 7001,
+        "name": "Team BDS R6",
+        "acronym": "BDS",
+        "logo": null,
+        "location": "FR",
+        "score": 2
+      },
+      {
+        "id": 7003,
+        "name": "Team Secret",
+        "acronym": "SEC",
+        "logo": null,
+        "location": "EU",
+        "score": 0
+      }
+    ]
+  }
+]
