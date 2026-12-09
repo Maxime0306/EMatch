@@ -70,24 +70,30 @@ export function StatusTabs({
               className={`inline-flex items-center gap-2 rounded-md border px-3.5 py-2 text-xs font-semibold uppercase tracking-wider transition cursor-pointer ${
                 active
                   ? tab.liveStyle
-                    ? 'border-[#1FDC62] bg-[#1FDC62]/15 text-[#1FDC62]'
-                    : 'border-[#FF005C] bg-[#FF005C]/15 text-white'
-                  : 'border-white/10 bg-[#1A1A1A] text-[#9E9E9E] hover:border-white/25 hover:text-[#F6F8F4]'
+                    ? 'border-[#10B94E] bg-[#10B94E]/15 text-[#0E9F44] dark:border-[#1FDC62] dark:bg-[#1FDC62]/15 dark:text-[#1FDC62]'
+                    : 'border-[#FF005C] bg-[#FF005C] text-white dark:bg-[#FF005C]/15 dark:text-white'
+                  : 'border-black/10 bg-[#F7F7F8] text-zinc-600 hover:border-black/25 hover:text-zinc-900 dark:border-white/10 dark:bg-[#1A1A1A] dark:text-[#9E9E9E] dark:hover:border-white/25 dark:hover:text-[#F6F8F4]'
               }`}
             >
               <span
                 className={
                   tab.liveStyle && tab.count > 0
-                    ? 'text-[#1FDC62]'
+                    ? 'text-[#10B94E] dark:text-[#1FDC62]'
                     : active
-                      ? 'text-[#FF005C]'
+                      ? 'text-white dark:text-[#FF005C]'
                       : ''
                 }
               >
                 {tab.icon}
               </span>
               <span>{tab.label}</span>
-              <span className="rounded-sm bg-black/30 px-1.5 py-0.5 text-[11px] tabular-nums">
+              <span
+                className={`rounded-sm px-1.5 py-0.5 text-[11px] tabular-nums ${
+                  active
+                    ? 'bg-black/15 dark:bg-black/30'
+                    : 'bg-black/5 dark:bg-black/30'
+                }`}
+              >
                 {tab.count}
               </span>
             </button>
@@ -101,8 +107,8 @@ export function StatusTabs({
         onClick={onToggleOnlyFavorites}
         className={`inline-flex items-center gap-2 rounded-md border px-3 py-2 text-xs font-semibold uppercase tracking-wider transition cursor-pointer ${
           onlyFavorites
-            ? 'border-[#FF005C] bg-[#410017] text-[#FF005C]'
-            : 'border-white/10 bg-[#1A1A1A] text-[#9E9E9E] hover:border-white/25 hover:text-[#F6F8F4]'
+            ? 'border-[#FF005C] bg-[#FF005C]/10 text-[#FF005C] dark:bg-[#410017] dark:text-[#FF005C]'
+            : 'border-black/10 bg-[#F7F7F8] text-zinc-600 hover:border-black/25 hover:text-zinc-900 dark:border-white/10 dark:bg-[#1A1A1A] dark:text-[#9E9E9E] dark:hover:border-white/25 dark:hover:text-[#F6F8F4]'
         }`}
       >
         <Star

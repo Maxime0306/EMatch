@@ -22,7 +22,7 @@ export function TeamLogo({ name, acronym, logo, size = 'md' }: TeamLogoProps) {
   if (logo && !imgError) {
     return (
       <div
-        className={`${sizeClass} shrink-0 flex items-center justify-center bg-[#232323] border border-white/10 p-1.5 overflow-hidden`}
+        className={`${sizeClass} shrink-0 flex items-center justify-center border border-black/10 bg-white p-1.5 overflow-hidden dark:border-white/10 dark:bg-[#232323]`}
       >
         <img
           src={logo}
@@ -37,11 +37,10 @@ export function TeamLogo({ name, acronym, logo, size = 'md' }: TeamLogoProps) {
 
   return (
     <div
-      className={`${sizeClass} shrink-0 relative flex items-center justify-center font-display font-extrabold uppercase tracking-wider border overflow-hidden select-none`}
+      className={`${sizeClass} shrink-0 relative flex items-center justify-center font-display font-extrabold uppercase tracking-wider border overflow-hidden select-none text-zinc-900 dark:text-[#F6F8F4]`}
       style={{
         backgroundColor: `${accent}18`,
         borderColor: `${accent}55`,
-        color: '#F6F8F4',
       }}
       title={name}
     >

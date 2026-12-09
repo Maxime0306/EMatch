@@ -1,50 +1,67 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-display: "Barlow Condensed", "DIN Next", "Helvetica Neue", Arial, sans-serif;
   --font-sans: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --color-canvas: #121212;
-  --color-surface: #1A1A1A;
-  --color-elevated: #232323;
-  --color-charcoal: #2D2D2D;
-  --color-primary: #FF005C;
-  --color-primary-dark: #410017;
-  --color-m8-pink: #EE3694;
-  --color-m8-lilac: #EC8FFF;
-  --color-m8-orange: #F7A221;
-  --color-success: #1FDC62;
-  --color-destructive: #FF0224;
-  --color-gold: #FFC400;
-  --color-lime: #B7FF00;
 }
 
+/* Light Mode by default — Gentle Mates editorial light aesthetic */
 :root {
+  color-scheme: light;
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #F7F7F8;
+  --bg-surface-hover: #EFEFF1;
+  --bg-elevated: #ECECEE;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-bar: #F3F3F5;
+  --text-primary: #111111;
+  --text-secondary: #52525B;
+  --text-muted: #71717A;
+  --border-subtle: rgba(0, 0, 0, 0.1);
+  --border-strong: rgba(0, 0, 0, 0.18);
+  --accent-primary: #FF005C;
+  --accent-m8: #EE3694;
+  --status-live: #10B94E;
+  --status-loss: #E11D48;
+  --tier-gold: #CA8A04;
+}
+
+/* Dark Mode — Gentle Mates /esports × The Gentle Suits */
+.dark {
   color-scheme: dark;
   --bg-canvas: #121212;
   --bg-surface: #1A1A1A;
+  --bg-surface-hover: #212121;
   --bg-elevated: #232323;
-  --bg-charcoal: #2D2D2D;
+  --bg-header: rgba(18, 18, 18, 0.92);
+  --bg-bar: #232323;
+  --text-primary: #F6F8F4;
+  --text-secondary: #C4C4C8;
+  --text-muted: #9E9E9E;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
   --accent-primary: #FF005C;
   --accent-m8: #EE3694;
   --status-live: #1FDC62;
   --status-loss: #FF0224;
   --tier-gold: #FFC400;
-  --text-primary: #F6F8F4;
-  --text-muted: #9E9E9E;
-  --border-subtle: rgba(255, 255, 255, 0.1);
 }
 
 html {
-  background-color: #121212;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
   font-family: var(--font-sans);
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #121212;
-  color: #F6F8F4;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
   min-height: 100vh;
   overflow-x: hidden;
+  transition: background-color 150ms ease, color 150ms ease;
 }
 
 .font-display {
@@ -56,39 +73,22 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Gentle Suits brush highlight effect */
-.brush-highlight {
-  position: relative;
-  display: inline-block;
-  z-index: 1;
-  padding: 0 0.22em;
-}
-.brush-highlight::before {
-  content: "";
-  position: absolute;
-  inset: 0.08em -0.05em 0.04em -0.05em;
-  background: #FF005C;
-  transform: skewX(-6deg) rotate(-1deg);
-  z-index: -1;
-}
-
-/* Subtle dark scrollbar */
+/* Subtle scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #121212;
+  background: var(--bg-canvas);
 }
 ::-webkit-scrollbar-thumb {
-  background: #2D2D2D;
+  background: var(--border-strong);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #FF005C;
 }
 
-/* Hide scrollbar for horizontal game strip */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

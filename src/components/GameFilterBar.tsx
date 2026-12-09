@@ -1,6 +1,7 @@
 import { Star } from 'lucide-react';
 import { GAMES } from '../config/games';
 import type { GameSlug } from '../types/esports';
+import { GameLogo } from './GameLogo';
 
 interface GameFilterBarProps {
   selectedGame: GameSlug | 'all';
@@ -18,7 +19,7 @@ export function GameFilterBar({
   onToggleGameFavorite,
 }: GameFilterBarProps) {
   return (
-    <div className="sticky top-16 z-30 border-b border-white/10 bg-[#232323]/95 backdrop-blur-md">
+    <div className="sticky top-14 z-30 border-b border-black/10 bg-[#F4F4F6]/95 backdrop-blur-md dark:border-white/10 dark:bg-[#232323]/95">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto py-2.5">
           {/* All Games Tab */}
@@ -28,13 +29,13 @@ export function GameFilterBar({
             className={`shrink-0 px-3.5 py-2 font-display text-sm font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer ${
               selectedGame === 'all'
                 ? 'bg-[#FF005C] text-white'
-                : 'bg-[#2D2D2D] text-[#EDEDED] hover:bg-[#383838]'
+                : 'border border-black/10 bg-white text-zinc-900 hover:bg-zinc-100 dark:border-white/10 dark:bg-[#2D2D2D] dark:text-[#EDEDED] dark:hover:bg-[#383838]'
             }`}
           >
             Tous les jeux
           </button>
 
-          {/* Individual Tier 1 Games (Gentle Mates sharp tabs + per-game accent) */}
+          {/* Individual Tier 1 Games with real SVG logos */}
           {GAMES.map((game) => {
             const isActive = selectedGame === game.slug;
             const isFav = isGameFavorite(game.slug);
@@ -43,14 +44,18 @@ export function GameFilterBar({
             return (
               <div
                 key={game.slug}
-                className="shrink-0 flex items-stretch border transition-all duration-200"
+                className={`shrink-0 flex items-stretch border transition-all duration-200 ${
+                  isActive
+                    ? ''
+                    : 'bg-white text-zinc-900 hover:bg-zinc-50 dark:bg-[#2D2D2D] dark:text-[#EDEDED] dark:hover:bg-[#383838]'
+                }`}
                 style={{
-                  backgroundColor: isActive ? game.accent : '#2D2D2D',
+                  backgroundColor: isActive ? game.accent : undefined,
                   borderColor: isActive
                     ? game.accent
                     : isFav
-                      ? `${game.accent}66`
-                      : 'rgba(255,255,255,0.08)',
+                      ? game.accent
+                      : undefined,
                 }}
               >
                 <button
@@ -58,19 +63,18 @@ export function GameFilterBar({
                   onClick={() => onSelectGame(game.slug)}
                   className="flex items-center gap-2 px-3 py-2 font-display text-sm font-bold uppercase tracking-wider cursor-pointer"
                   style={{
-                    color: isActive ? game.accentText : '#EDEDED',
+                    color: isActive ? game.accentText : undefined,
                   }}
                 >
                   <span
-                    className="h-2 w-2 shrink-0"
                     style={{
-                      backgroundColor: isActive ? game.accentText : game.accent,
+                      color: isActive ? game.accentText : game.accent,
                     }}
-                  />
-                  <span>{game.name}</span>
-                  <span
-                    className="text-[11px] font-semibold tabular-nums opacity-75"
                   >
+                    <GameLogo game={game.slug} className="h-4 w-4 shrink-0" />
+                  </span>
+                  <span>{game.name}</span>
+                  <span className="text-[11px] font-semibold tabular-nums opacity-70">
                     ({count})
                   </span>
                 </button>
@@ -87,12 +91,11 @@ export function GameFilterBar({
                       : `Ajouter ${game.name} aux favoris`
                   }
                   aria-label={`Favori ${game.name}`}
-                  className="flex items-center justify-center border-l px-2 transition hover:bg-black/20 cursor-pointer"
-                  style={{
-                    borderColor: isActive
-                      ? 'rgba(0,0,0,0.18)'
-                      : 'rgba(255,255,255,0.08)',
-                  }}
+                  className={`flex items-center justify-center border-l px-2 transition cursor-pointer ${
+                    isActive
+                      ? 'border-black/20 hover:bg-black/15'
+                      : 'border-black/10 hover:bg-black/5 dark:border-white/10 dark:hover:bg-white/10'
+                  }`}
                 >
                   <Star
                     className="h-3.5 w-3.5 transition-transform active:scale-90"
@@ -100,14 +103,14 @@ export function GameFilterBar({
                       color: isFav
                         ? isActive
                           ? game.accentText
-                          : '#FFC400'
+                          : '#EAB308'
                         : isActive
                           ? game.accentText
                           : '#9E9E9E',
                       fill: isFav
                         ? isActive
                           ? game.accentText
-                          : '#FFC400'
+                          : '#EAB308'
                         : 'none',
                     }}
                   />
